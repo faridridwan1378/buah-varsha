@@ -1,0 +1,74 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Poppins', sans-serif; background:#f8fff4; color:#333; }
+header {
+  background: linear-gradient(135deg, #4CAF50, #8BC34A);
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+  position: relative;
+}
+header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+.cart-icon {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 1.8rem;
+  cursor: pointer;
+  background: rgba(0,0,0,0.2);
+  padding: 8px 15px;
+  border-radius: 50px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+.card:hover { transform: translateY(-10px); }
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.card h3 { padding: 15px 15px 5px; font-size: 1.3rem; }
+.card p.price { padding: 0 15px; font-size: 1.4rem; color: #33a537; font-weight: bold; }
+.card button {
+  margin: 15px;
+  padding: 12px;
+  width: calc(100% - 30px);
+  background: #FF9800;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Keranjang Sidebar */
+.cart-overlay { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:9; }
+.cart-sidebar {
+  position:fixed; right:-400px; top:0; width:380px; height:100%;
+  background:white; box-shadow:-5px 0 15px rgba(0,0,0,0.2);
+  transition:0.4s; z-index:10; padding:20px; overflow-y:auto;
+}
+.cart-sidebar h2 { margin-bottom:20px; }
+.cart-item { display:flex; justify-content:space-between; margin:15px 0; padding-bottom:10px; border-bottom:1px solid #eee; }
+.total { font-size:1.4rem; font-weight:bold; margin:20px 0; color:#4CAF50; }
+.checkout-btn {
+  width:100%; padding:15px; background:#25D366; color:white; border:none;
+  font-size:1.1rem; cursor:pointer; border-radius:8px;
+}
+.clear-btn { width:100%; margin-top:10px; padding:12px; background:#f44336; color:white; border:none; cursor:pointer; border-radius:8px; }
+
+.show-cart .cart-overlay { display:block; }
+.show-cart .cart-sidebar { right:0; }

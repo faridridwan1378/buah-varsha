@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Varsha Fruits & Goods - Buah Segar</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>🍊 Varsha Fruits & Goods</h1>
+    <p>Fresh & Updated Everyday</p>
+    <div class="cart-icon" onclick="toggleCart()">
+      🛒 <span id="cart-count">0</span>
+    </div>
+  </header>
+
+  <div class="products" id="products"></div>
+
+  <!-- Keranjang Belanja -->
+  <div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+  <div class="cart-sidebar" id="cart-sidebar">
+    <h2>Keranjang Belanja</h2>
+    <div id="cart-items"></div>
+    <div class="total">Total: Rp <span id="total-price">0</span></div>
+    <button onclick="checkout()" class="checkout-btn">Checkout via WhatsApp</button>
+    <button onclick="clearCart()" class="clear-btn">Kosongkan Keranjang</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
